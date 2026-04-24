@@ -1,0 +1,1 @@
+[{"from": "income_level", "to": "life_expectancy", "effect": 2.661}, {"from": "education_years", "to": "life_expectancy", "effect": 1.8}, {"from": "doctors_per1000", "to": "life_expectancy", "effect": 1.5}, {"from": "smoking_rate", "to": "life_expectancy", "effect": -6.0}, {"from": "diet_quality", "to": "life_expectancy", "effect": 0.5}]
